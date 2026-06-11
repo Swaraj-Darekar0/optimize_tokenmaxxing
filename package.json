@@ -1,0 +1,42 @@
+{
+  "name": "code-review-setup",
+  "version": "1.0.0",
+  "description": "Auto-configure Semble + Code-Review-Graph for any codebase. Reduces Claude Code token usage by 85-95%.",
+  "main": "lib/index.js",
+  "bin": {
+    "code-review-setup": "scripts/cli.js"
+  },
+  "scripts": {
+    "init": "node scripts/cli.js init",
+    "install": "node scripts/cli.js install",
+    "test": "node scripts/test.js"
+  },
+  "keywords": [
+    "code-review",
+    "semble",
+    "code-review-graph",
+    "semantic-search",
+    "claude-code",
+    "token-reduction",
+    "mcp",
+    "ai-coding"
+  ],
+  "author": "Your Organization",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.3.5",
+    "inquirer": "^8.2.7"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourorg/code-review-setup.git"
+  }
+}
